@@ -1,0 +1,63 @@
+<section class="hero">
+  <div class="hero-content">
+    <h1 class="hero-title">
+
+      {{ displayedText }}
+      @if (showCursor) {
+        <span class="cursor">|</span>
+      }
+    </h1>
+    <p class="hero-subtitle">
+      I turn complex problems into elegant, interactive experiences
+    </p>
+    <div class="cta-buttons">
+      <a routerLink="/projects" class="btn btn-primary">See my Projects</a>
+      <a routerLink="/contact" class="btn btn-secondary">Contact Me</a>
+    </div>
+  </div>
+  <div class="hero-animation">
+    <div class="circle-animation"></div>
+    <div class="circle-animation delay"></div>
+  </div>
+</section>
+
+<section class="skills">
+  <h2>My Superpowers</h2>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <h3>Angular & TypeScript</h3>
+      <p>Expert in modular, reusable components</p>
+    </div>
+    <div class="skill-card">
+      <h3>Responsive Design & Animations</h3>
+      <p>Interfaces that are intuitive & fun</p>
+    </div>
+    <div class="skill-card">
+      <h3>Git & CI/CD</h3>
+      <p>Fast, safe deployments</p>
+    </div>
+    <div class="skill-card">
+      <h3>Problem Solving</h3>
+      <p>Debugging & optimization wizard</p>
+    </div>
+  </div>
+</section>
+
+<app-visual-technologies></app-visual-technologies>
+<app-highlights></app-highlights>
+
+<hr/>
+<section class="highlights">
+  <h2>Achievements & Highlights</h2>
+  <ul>
+    <li>Built 5+ production-ready Angular applications for enterprise clients, improving user engagement</li>
+    <li>Architected and implemented reusable Angular component libraries, reducing development time</li>
+    <li>Delivering on time and exceeding client expectations</li>
+    <li>Introduced automated testing, CI/CD pipelines, and code standards, eliminating a great amount of post-release bugs</li>
+    <li>Conducted internal front-end trainings, teaching the introduction into the front-end world to 10 students</li>
+    <li>AWS Certified Cloud Practitioner</li>
+    <li>Recognized as Performer in current team for quick solutions, clean code delivery and efficient communication</li>
+  </ul>
+</section>
+
+

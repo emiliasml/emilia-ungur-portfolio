@@ -1,0 +1,118 @@
+<section class="highlights">
+  <h2>Highlights & Skills</h2>
+
+  <div class="highlights-container">
+    <!-- LEFT SIDE: buttons / list -->
+    <div class="highlights-list">
+      <h3>Technical Skills</h3>
+      <ul>
+        <li
+          [class.active]="selected === 0"
+          (click)="select(0)">Angular & TypeScript
+        </li>
+        <li
+          [class.active]="selected === 1"
+          (click)="select(1)">HTML, CSS, JavaScript
+        </li>
+        <li
+          [class.active]="selected === 2"
+          (click)="select(2)">AWS & CI/CD
+        </li>
+        <li
+          [class.active]="selected === 3"
+          (click)="select(3)">Node.js & Backend Basics
+        </li>
+      </ul>
+
+      <h3>Soft Skills & Leadership</h3>
+      <ul>
+        <li
+          [class.active]="selected === 4"
+          (click)="select(4)">Communication & Mentoring
+        </li>
+        <li
+          [class.active]="selected === 5"
+          (click)="select(5)">Empathy & Team Awareness
+        </li>
+        <li
+          [class.active]="selected === 6"
+          (click)="select(6)">Ownership & Initiative
+        </li>
+      </ul>
+    </div>
+
+    <!-- RIGHT SIDE: card / extra info -->
+    <div class="highlights-card">
+      <div *ngIf="selected === 0" class="card-content">
+        <ul>
+          <li>Expert in <strong>Angular 19+</strong> with modular architecture and best practices</li>
+          <li>Advanced <strong>RxJS</strong> – Observables, Subjects, operators, multicasting</li>
+          <li>Implemented <strong>Reactive Forms</strong> with custom validations and optimized performance</li>
+          <li>Developed <strong>lazy-loaded modules</strong> to reduce bundle size and improve app performance</li>
+          <li>Managed state using <strong>NgRx</strong> – actions, reducers, effects, selectors</li>
+          <li>Performed <strong>unit & integration testing</strong> with Jasmine/Karma, ensuring high coverage</li>
+          <li>Integrated and handled <strong>REST APIs</strong> with robust error management and retry strategies</li>
+          <li>Built and maintained <strong>component libraries / design systems</strong> for reusable UI</li>
+          <li>Utilized <strong>Angular CLI & schematics</strong> for automated code generation</li>
+          <li>Contributed to <strong>CI/CD pipelines</strong> – automated builds, tests, and deployments</li>
+          <li>Followed <strong>TypeScript strict mode, linting, and formatting</strong> for clean and maintainable code
+          </li>
+          <li>Proficient in <strong>profiling & debugging</strong> with Chrome DevTools and Angular DevTools</li>
+          <li>Active in <strong>code reviews & mentoring</strong> colleagues on Angular best practices</li>
+        </ul>
+      </div>
+
+      <div *ngIf="selected === 1">
+        <ul>
+          <li><strong>Conducted internal trainings</strong> for colleagues on HTML, CSS, JavaScript/TypeScript</li>
+          <li><strong>Delivered MHP Summer Internship sessions</strong> (theory + practice), guiding students to build a
+            real app
+          </li>
+          <li><strong>Supported interns</strong> in understanding core programming concepts</li>
+          <li><strong>Onboarded new team members</strong> into project workflows and tools</li>
+          <li><strong>Developed reusable generic components</strong> in the project’s Core Library</li>
+          <li><strong>Authored documentation and tutorials</strong> to facilitate team-wide knowledge sharing</li>
+          <li><strong>Mentored juniors</strong> through code reviews and pair programming</li>
+          <li><strong>Drove adoption</strong> of new tools, workflows, and coding standards</li>
+          <li><strong>Assisted teammates</strong> in debugging complex issues and shared troubleshooting techniques</li>
+          <li><strong>Improved codebase maintainability</strong> and scalability across the project</li>
+        </ul>
+      </div>
+
+      <div *ngIf="selected === 2">
+        <ul>
+          <li>AWS Cloud Practitioner certified<br></li>
+          <li>Experience with deployments & CI/CD pipelines</li>
+        </ul>
+      </div>
+
+      <div *ngIf="selected === 3">
+        <ul>
+          <li> Basic experience, JWT, Express, learning deeper backend</li>
+        </ul>
+      </div>
+
+      <div *ngIf="selected === 4">
+        <ul>
+          <li>Conducted interviews & training sessions</li>
+          <li>Collaborated with PO and PM closely</li>
+          <li>Active in code reviews and knowledge sharing</li>
+        </ul>
+      </div>
+
+      <div *ngIf="selected === 5">
+        <ul>
+          <li>Considerate of colleagues’ needs, avoids imposing</li>
+          <li>Self-reflection & awareness of perception</li>
+        </ul>
+      </div>
+
+      <div *ngIf="selected === 6">
+        <ul>
+          <li>Takes responsibility for epics and deliverables</li>
+          <li>Constantly learning and contributing beyond code</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

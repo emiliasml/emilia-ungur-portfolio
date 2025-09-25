@@ -1,0 +1,65 @@
+.highlights {
+  padding: 3rem 2rem;
+  background-color: #ede9fe; // light purple
+  color: #111827; // black
+  font-family: 'Inter', sans-serif;
+
+  h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    font-weight: 700;
+    text-align: center;
+    color: #1e3a8a;
+  }
+
+  .highlights-container {
+    display: flex;
+    gap: 2rem;
+
+    .highlights-list {
+      width: 50%;
+
+      h3 {
+        font-size: 1.25rem;
+        margin-top: 1rem;
+        margin-bottom: 0.5rem;
+        color: #4c1d95;
+      }
+
+      ul {
+        list-style: none;
+        padding: 0;
+
+        li {
+          background-color: #f3efff;
+          margin-bottom: 0.5rem;
+          padding: 0.75rem 1rem;
+          border-radius: 0.5rem;
+          cursor: pointer;
+          transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+          &:hover {
+            transform: translateX(5px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+          }
+
+          &.active {
+            background-color: #d8b4fe;
+            font-weight: 600;
+          }
+        }
+      }
+    }
+
+    .highlights-card {
+      width: 50%;
+      background-color: #fff;
+      padding: 1.5rem;
+      border-radius: 1rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      font-size: 0.975rem;
+      line-height: 1.5;
+      transition: all 0.3s ease;
+    }
+  }
+}

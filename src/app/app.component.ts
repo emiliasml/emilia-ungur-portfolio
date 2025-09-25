@@ -8,5 +8,5 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.component.scss'
 })
 export class AppComponent {
-  title = 'emilia-ungur-portfolio';
+  readonly title: string = 'Emilia Ungur Portfolio';
 }

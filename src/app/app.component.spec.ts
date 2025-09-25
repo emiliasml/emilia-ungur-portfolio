@@ -14,16 +14,16 @@ describe('AppComponent', () => {
     expect(app).toBeTruthy();
   });
 
-  it(`should have the 'emilia-ungur-portfolio' title`, () => {
+  it(`should have the 'Emilia Ungur Portfolio' title`, () => {
     const fixture = TestBed.createComponent(AppComponent);
     const app = fixture.componentInstance;
-    expect(app.title).toEqual('emilia-ungur-portfolio');
+    expect(app.title).toEqual('Emilia Ungur Portfolio');
   });
 
   it('should render title', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, emilia-ungur-portfolio');
+    expect(compiled.querySelector('h1')?.textContent).toContain('Hello, Emilia Ungur Portfolio');
   });
 });
